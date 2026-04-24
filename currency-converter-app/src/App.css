@@ -1,0 +1,38 @@
+body {
+  font-family: Arial;
+  background: #f4f6f8;
+  text-align: center;
+}
+
+.App {
+  margin-top: 50px;
+}
+
+.converter {
+  background: white;
+  padding: 20px;
+  width: 300px;
+  margin: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+select, input {
+  padding: 8px;
+  margin: 5px;
+  width: 45%;
+}
+
+input {
+  width: 90%;
+}
+
+h2 {
+  margin-top: 20px;
+}
